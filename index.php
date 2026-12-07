@@ -79,10 +79,9 @@
                         </div>
                         <div class="profile-id" id="google-scholar">
                             <span class="profile-id-badge">Google&nbsp;Scholar</span>
-                            <span>Yudong&nbsp;Sun</span>
                             <div class="profile-id-link">
                                 <i class="fab fa-google-scholar" aria-hidden="true"></i>
-                                <a href="//scholar.google.com/citations?user=sK2gAT8AAAAJ">https://scholar.google.com/citations?user=sK2gAT8AAAAJ</a>
+                                <a href="//scholar.google.com/citations?user=sK2gAT8AAAAJ">Yudong&nbsp;Sun</a>
                             </div>
                         </div>
                     </div>
