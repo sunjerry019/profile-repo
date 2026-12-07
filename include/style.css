@@ -12,6 +12,7 @@
     --affil-bg: rgb(99, 99, 99);
     --award-bg: rgb(133, 14, 14);
     --orcid: #A6CE39;
+    --scholar: #4285F4;
 }
 
 /* Main */
@@ -197,13 +198,17 @@ a[href^="mailto:"]:active { color: #06c; }
 #body #projects .content .project .project_desc { text-align: justify; word-wrap: break-word; hyphens: auto; width: 100% }
 
 /* Scientific Works */
-#scientific_works .content #orcid { display: flex; flex-flow: row; justify-content: flex-start; align-items: center; align-content: flex-start; border-bottom: 1px dashed #777; padding-bottom: 10px; margin-bottom: 10px; flex-wrap: wrap; }
-#scientific_works .content #orcid span { padding-bottom: 2px; margin-right: 0.5em; }
-#scientific_works .content #orcid span:first-child { margin-right: calc(1em + 10px); font-weight: bold; font-size: smaller; padding: 2px 5px; background-color: var(--orcid); position: relative; }
-#scientific_works .content #orcid span:first-child:after { content: ""; border-bottom: 10px solid transparent; border-left: 10px solid var(--orcid); position: absolute; right: -10px; top: 0; bottom: 0; margin: auto; } /* https://css-tricks.com/snippets/css/css-triangle/ */
-#scientific_works .content #orcid #orcid-link { display: flex; flex-flow: row; justify-content: flex-start; align-items: center; align-content: flex-start; } 
-#scientific_works .content #orcid #orcid-link img { margin-right: 0.3em; }
-/* #scientific_works .content #orcid a { font-family: "Roboto Mono", monospace; font-size: smaller; } */
+#scientific_works .content #profile-ids { display: flex; flex-flow: column; gap: 8px; border-bottom: 1px dashed #777; padding-bottom: 10px; margin-bottom: 10px; }
+#scientific_works .content .profile-id { display: flex; flex-flow: row; justify-content: flex-start; align-items: center; align-content: flex-start; flex-wrap: wrap; }
+#scientific_works .content #orcid { --id-bg: var(--orcid); }
+#scientific_works .content #google-scholar { --id-bg: var(--scholar); --id-fg: white; }
+#scientific_works .content .profile-id span { padding-bottom: 2px; margin-right: 0.5em; }
+#scientific_works .content .profile-id .profile-id-badge { margin-right: calc(1em + 10px); font-weight: bold; font-size: smaller; padding: 2px 5px; background-color: var(--id-bg); color: var(--id-fg, currentColor); position: relative; }
+#scientific_works .content .profile-id .profile-id-badge:after { content: ""; border-bottom: 10px solid transparent; border-left: 10px solid var(--id-bg); position: absolute; right: -10px; top: 0; bottom: 0; margin: auto; } /* https://css-tricks.com/snippets/css/css-triangle/ */
+#scientific_works .content .profile-id .profile-id-link { display: flex; flex-flow: row; justify-content: flex-start; align-items: center; align-content: flex-start; min-width: 0; overflow-wrap: anywhere; }
+#scientific_works .content .profile-id .profile-id-link img { margin-right: 0.3em; }
+#scientific_works .content .profile-id .profile-id-link i { margin-right: 0.3em; font-size: 16px; width: 16px; text-align: center; color: var(--scholar); }
+/* #scientific_works .content .profile-id a { font-family: "Roboto Mono", monospace; font-size: smaller; } */
 #scientific_works .content .works {display: flex; flex-flow: column; gap: 25px; }
 #scientific_works .content .sciwork { display: flex; flex-flow: column; }
 #scientific_works .content .sciwork .sciwork_type { font-size: smaller; margin-bottom: 10px;}
@@ -226,8 +231,8 @@ a[href^="mailto:"]:active { color: #06c; }
 #contact #socials a:first-child { padding-left: 0px; }
 #contact #socials a:hover i.fab { color : var(--link-color); }
 #contact #socials a:link .fa-linkedin, #contact #socials a:visited .fa-linkedin { color: #0A66C2; }
-#contact #socials a:link .fa-facebook-square, #contact #socials a:visited .fa-facebook-square { color: #046FE5; }
-#contact #socials a:link .fa-github-square, #contact #socials a:visited .fa-github-square { color: #0F0E0F; }
+#contact #socials a:link .fa-square-facebook, #contact #socials a:visited .fa-square-facebook { color: #046FE5; }
+#contact #socials a:link .fa-square-github, #contact #socials a:visited .fa-square-github { color: #0F0E0F; }
 
 #institute_website { display: inline-block; background-color: #ffdd9d; padding: 0px 5px; font-weight: bold; }
 #contact .short-sep { width: 100px; height: 0px; border-top: 2px dashed #999; margin: 10px 0px; display: block; }

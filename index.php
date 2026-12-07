@@ -10,7 +10,7 @@
 
         <title><?php echo $strings["name"][$lang] ?></title>
         <link href="//fonts.googleapis.com/css?family=Roboto+Mono|Source+Sans+Pro" rel="stylesheet">
-        <link rel="stylesheet" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" crossorigin="anonymous">
+        <link rel="stylesheet" href="//use.fontawesome.com/releases/v6.7.2/css/all.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous">
         <!-- <link rel="stylesheet" href="assets/flag-icon-css-master/css/flag-icon.min.css" type="text/css"/> -->
         <link rel="stylesheet" href="include/style.css<?php echo '?v='.rand(); ?>" type="text/css"/>
         <?php 
@@ -68,12 +68,22 @@
             <div id="scientific_works" class="bulk">
                 <h2><?php echo $strings["sciworks"][$lang] ?></h2>
                 <div class="content">
-                    <div id="orcid">
-                        <span>ORCID</span>
-                        <span>Yudong&nbsp;Sun</span>
-                        <div id="orcid-link">
-                            <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" />
-                            <a href="//orcid.org/0000-0002-1444-7474"> https://orcid.org/0000-0002-1444-7474</a>
+                    <div id="profile-ids">
+                        <div class="profile-id" id="orcid">
+                            <span class="profile-id-badge">ORCID</span>
+                            <span>Yudong&nbsp;Sun</span>
+                            <div class="profile-id-link">
+                                <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" />
+                                <a href="//orcid.org/0000-0002-1444-7474"> https://orcid.org/0000-0002-1444-7474</a>
+                            </div>
+                        </div>
+                        <div class="profile-id" id="google-scholar">
+                            <span class="profile-id-badge">Google&nbsp;Scholar</span>
+                            <span>Yudong&nbsp;Sun</span>
+                            <div class="profile-id-link">
+                                <i class="fab fa-google-scholar" aria-hidden="true"></i>
+                                <a href="//scholar.google.com/citations?user=sK2gAT8AAAAJ">https://scholar.google.com/citations?user=sK2gAT8AAAAJ</a>
+                            </div>
                         </div>
                     </div>
                     <div class="works">
@@ -141,9 +151,9 @@
                         </tr>
                     </table>
                     <div id="socials">
-                        <a href="//www.facebook.com/yudongsun019/"><i class="fab fa-facebook-square"></i></a>
+                        <a href="//www.facebook.com/yudongsun019/"><i class="fab fa-square-facebook"></i></a>
                         <a href="//www.linkedin.com/in/sunjerry019/"><i class="fab fa-linkedin"></i></a>
-                        <a href="//github.com/sunjerry019"><i class="fab fa-github-square"></i></a>
+                        <a href="//github.com/sunjerry019"><i class="fab fa-square-github"></i></a>
                     </div>
                 </div>
             </div>
